@@ -22,6 +22,8 @@
 
 <!-- /TOC -->
 
+Yadda yadda <a href="#note1" id="note1ref"><sup>1</sup></a>
+
 <h2>Históricos de Versão</h2>
 
 |    Data    | Descrição                                                                                |             Autor             |          Revisor           |
@@ -379,7 +381,7 @@ Como resposta aos problemas encontrados seguem proposições:
 
 <div class="page-break" />
 
-Yadda yadda <a href="#note1" id="note1ref"><sup>1</sup></a>
+
 
 
 <!--
@@ -731,5 +733,5 @@ Mesmo forçando a instalação do pacote ngFx, ainda ocorre o erro com outros co
 
 Dessa forma a principal preocupação em relação ao front-end é encontrar as bibliotecas corretas, realizando pouco ajuste em código fonte da aplicação para garantir que a mesma possa ser evoluída. No formato atual qualquer modificação ou adição de componentes pode levar a falha de construção na aplicação, conforme demonstrado acima, estendendo o tempo de desenvolvimento indefinidamente para os acertos necessários, já que, seria preciso realizar as correções havendo até mesmo a possibilidade de se criar bibliotecas de componentes para adequar o desenvolvimento do front-end.
 
-<b id="f1">1</b> Footnote content here. [↩](#a1)
+
 <a id="note1" href="#note1ref"><sup>1 [↩]</sup></a>Here is the footnote text.
